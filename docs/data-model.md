@@ -87,7 +87,7 @@ erDiagram
 
 | Element | Implementare |
 |---|---|
-| Bază de date implicită | **H2 2.x în mod fișier**: `jdbc:h2:file:./data/goaltracker;MODE=PostgreSQL`. Datele se salvează în `backend/data/goaltracker.mv.db` și rămân după repornire. Folderul este ignorat de Git. |
+| Bază de date implicită | **H2 2.x în mod fișier**: `jdbc:h2:file:./data/goaltracker;MODE=PostgreSQL`. Datele se salveaza in `backend/data/goaltracker.mv.db` și raman dupa repornire. Folderul este ignorat de Git. |
 | Bază de date alternativă | PostgreSQL, prin profilul `postgres` (`application-postgres.properties`, variabilele `DB_URL`, `DB_USER`, `DB_PASSWORD`). |
 | Acces la date | Spring Data JPA (Hibernate 7): repository-uri, interogări JPQL cu proiecții în `record`-uri și JPA Specifications pentru filtrarea dinamică. |
 | Creare și versionare schemă | **Flyway**: `src/main/resources/db/migration/V1__init_schema.sql` rulează automat la prima pornire. Versiunea aplicată se ține în tabelul `flyway_schema_history`. Modificările viitoare se fac prin scripturi noi (`V2__...sql`). |
