@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { PRIORITY, TASK_STATUS } from '../format'
 import { ErrorMessage, FieldError } from './ui'
 
+/* Form pentru crearea Taskurilor */
 export default function TaskForm({ initial, onSubmit, onCancel, submitLabel = 'Salvează', showStatus = false }) {
   const [form, setForm] = useState({
     title: initial?.title ?? '',
