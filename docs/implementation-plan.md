@@ -4,13 +4,11 @@
 
 | Alegere | Motiv |
 |---|---|
-| Java 21 + Spring Boot | Cunoscut de cel puțin un membru; structură clară (controller, service, repository); Spring Security gata făcut pentru JWT. |
-| PostgreSQL | Date relaționale clare (utilizator, obiectiv, task, sesiune); agregări SQL bune pentru statistici. |
+| Java 21 + Spring Boot 4 | Cunoscut de cel puțin un membru; structură clară (controller, service, repository); Spring Security gata făcut pentru JWT. |
+| H2 (mod fișier) + Flyway | Bază de date relațională inclusă în aplicație: nu necesită instalare, datele rămân pe disc. Schema este versionată cu Flyway în SQL standard, deci se poate trece la PostgreSQL (profilul `postgres`) fără modificări de cod. |
 | React + Vite | Interfață dinamică (cronometru, grafice); ecosistem mare. |
 | Chart.js | Grafice simple, suficiente pentru statistici lunare și anuale. |
-| Docker Compose | Pornirea bazei de date și a aplicației identic pe toate calculatoarele echipei. |
-
-
+| Maven Wrapper + npm | Pornirea aplicației identic pe toate calculatoarele echipei, doar cu Java 21 și Node.js instalate (fără Docker). |
 
 ## Strategia de versionare
 
@@ -22,18 +20,18 @@
 
 ## Planul de implementare
 
-| Etapa | Conținut | Cerințe | Prioritate |
-|---|---|---|---|
-| 1. Fundație | Repo, structura proiectului, baza de date, Docker Compose | NFR-06, NFR-08 | Mare |
-| 2. Autentificare | Register, login, JWT, izolarea datelor | FR-01, FR-02, NFR-01, NFR-02 | Mare |
-| 3. Obiective și task-uri | CRUD, status, progres | FR-03, FR-04, FR-05, FR-08 | Mare |
-| 4. Timp | Cronometru, sesiuni, timp manual | FR-06, FR-07 | Mare |
-| 5. Dashboard | Obiective active, task-uri de azi, întârzieri | FR-09, FR-15 | Medie |
-| 6. Statistici | Endpoint-uri lunare și anuale, grafice, teste | FR-10, FR-11, NFR-07 | Mare |
-| 7. Finisare | Filtre, design responsiv, remedieri | FR-12, NFR-04 | Medie |
-| 8. Opțional | Categorii, export CSV | FR-13, FR-14 | Mică |
+| Etapa | Conținut | Cerințe | Prioritate | Stare |
+|---|---|---|---|---|
+| 1. Fundație | Repo, structura proiectului, baza de date H2 + Flyway, rulare locală fără Docker | NFR-06, NFR-08 | Mare | ✅ Realizat |
+| 2. Autentificare | Register, login, JWT, izolarea datelor | FR-01, FR-02, NFR-01, NFR-02 | Mare | ✅ Realizat |
+| 3. Obiective și task-uri | CRUD, status, progres | FR-03, FR-04, FR-05, FR-08 | Mare | ✅ Realizat |
+| 4. Timp | Cronometru, sesiuni, timp manual | FR-06, FR-07 | Mare | ✅ Realizat |
+| 5. Dashboard | Obiective active, task-uri de azi, întârzieri | FR-09, FR-15 | Medie | ✅ Realizat |
+| 6. Statistici | Endpoint-uri lunare și anuale, grafice, teste | FR-10, FR-11, NFR-07 | Mare | ✅ Realizat |
+| 7. Finisare | Filtre, design responsiv, remedieri | FR-12, NFR-04 | Medie | ✅ Realizat |
+| 8. Opțional | Categorii, export CSV | FR-13, FR-14 | Mică | Parțial: export CSV realizat, categorii nerealizate |
 
-## Repartizarea responsabilităților (de completat)
+## Repartizarea responsabilităților
 
 | Zonă | Responsabil |
 |---|---|

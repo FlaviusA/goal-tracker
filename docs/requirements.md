@@ -33,4 +33,4 @@ Prioritizare MoSCoW: **M** = obligatoriu, **S** = important, **C** = dorit dacă
 | NFR-05 | API-ul respectă convențiile REST și returnează coduri HTTP corecte. | M |
 | NFR-06 | Codul este versionat în Git, iar modificările intră prin Pull Request. | M |
 | NFR-07 | Logica de calcul a statisticilor are teste automate. | S |
-| NFR-08 | Aplicația rulează local cu o singură comandă (Docker Compose). | C |
+| NFR-08 | Aplicația rulează local fără instalări suplimentare (fără Docker sau server de baze de date): o comandă pentru backend și una pentru frontend. | C |
