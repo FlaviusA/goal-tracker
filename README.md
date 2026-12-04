@@ -24,21 +24,21 @@ Obiectivele personale și academice se pierd ușor între liste de task-uri, cal
 
 | Funcționalitate | Cerință | Stare |
 |---|---|---|
-| Înregistrare, autentificare și delogare (JWT, parole BCrypt) | FR-01, FR-02, NFR-01 | ✅ |
-| CRUD obiective (titlu, descriere, termen, status) | FR-03 | ✅ |
-| CRUD task-uri (titlu, prioritate, durată estimată, termen, status) | FR-04, FR-05 | ✅ |
-| Cronometru pe task (start / stop), sesiuni de lucru salvate | FR-06 | ✅ |
-| Adăugare manuală de timp, ștergere sesiuni | FR-07 | ✅ |
-| Progresul obiectivului calculat automat (task-uri finalizate / total) | FR-08 | ✅ |
-| Dashboard: obiective active, task-uri de azi, în lucru, întârziate | FR-09, FR-15 | ✅ |
-| Statistici lunare (pe zile) și anuale (pe luni) cu grafice | FR-10, FR-11 | ✅ |
-| Căutare și filtrare task-uri (status, prioritate, obiectiv, perioadă, întârziate, text) | FR-12 | ✅ |
-| Export CSV al statisticilor anuale | FR-14 | ✅ |
-| Izolarea datelor: fiecare utilizator vede doar datele proprii | NFR-02 | ✅ |
-| Validarea intrărilor și erori JSON uniforme cu coduri HTTP corecte | NFR-05 | ✅ |
-| Teste automate (23 de teste: unitare și de integrare) | NFR-07 | ✅ |
-| Interfață responsivă (desktop și telefon) | NFR-04 | ✅ |
-| Gruparea obiectivelor pe categorii | FR-13 | ⏳ neimplementat |
+| Înregistrare, autentificare și delogare (JWT, parole BCrypt) | FR-01, FR-02, NFR-01 | + |
+| CRUD obiective (titlu, descriere, termen, status) | FR-03 | + |
+| CRUD task-uri (titlu, prioritate, durată estimată, termen, status) | FR-04, FR-05 | + |
+| Cronometru pe task (start / stop), sesiuni de lucru salvate | FR-06 | + |
+| Adăugare manuală de timp, ștergere sesiuni | FR-07 | + |
+| Progresul obiectivului calculat automat (task-uri finalizate / total) | FR-08 | + |
+| Dashboard: obiective active, task-uri de azi, în lucru, întârziate | FR-09, FR-15 | + |
+| Statistici lunare (pe zile) și anuale (pe luni) cu grafice | FR-10, FR-11 | + |
+| Căutare și filtrare task-uri (status, prioritate, obiectiv, perioadă, întârziate, text) | FR-12 | + |
+| Export CSV al statisticilor anuale | FR-14 | + |
+| Izolarea datelor: fiecare utilizator vede doar datele proprii | NFR-02 | + |
+| Validarea intrărilor și erori JSON uniforme cu coduri HTTP corecte | NFR-05 | + |
+| Teste automate (23 de teste: unitare și de integrare) | NFR-07 | + |
+| Interfață responsivă (desktop și telefon) | NFR-04 | + |
+| Gruparea obiectivelor pe categorii | FR-13 |  neimplementat inca |
 
 ## Tehnologii utilizate
 
@@ -73,7 +73,7 @@ La prima pornire:
 - Flyway creează tabelele;
 - se creează contul demonstrativ **demo@goaltracker.ro / demo1234**, cu obiective, task-uri și sesiuni de lucru din ultimele luni.
 
-### 2. Pornirea frontend-ului (port 5173), într-un al doilea terminal
+### 2. Pornirea frontend-ului (port 5173), intr-un al doilea terminal
 
 ```bash
 cd frontend
@@ -81,7 +81,7 @@ npm install                     # doar prima dată
 npm run dev
 ```
 
-Apoi deschide **http://localhost:5173** și autentifică-te cu contul demo sau creează un cont nou. Vite redirecționează cererile `/api` către backend.
+Apoi deschide **http://localhost:5173** și autentifica-te cu contul demo sau creează un cont nou. Vite redirecționează cererile `/api` către backend.
 
 ### Rularea testelor
 
